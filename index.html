@@ -117,6 +117,23 @@
 
             <article class="project">
                 <div class="project-head">
+                    <h3>Secure Scan: QR Visitor Verification &amp; Access Tracking</h3>
+                    <span class="project-meta mono">Public repo · Solo project</span>
+                </div>
+                <p>
+                    Built from scratch as a solo Android app for real-time visitor verification and location-based entry and exit tracking. Operators sign in, pick a location, scan visitor QR codes with ZXing and CameraX, verify identity against backend REST APIs, and log entry or exit actions with clear loading, success, and error states.
+                </p>
+                <p>
+                    Organized using Clean Architecture (<code>data</code>, <code>domain</code>, <code>presentation</code>) with Dagger Hilt dependency injection, Data Binding, and Navigation Component. Local Room data is encrypted with SQLCipher.
+                </p>
+                <div class="project-stack mono">Java &amp; Kotlin · Clean Architecture · MVVM · Hilt · Room + SQLCipher · Retrofit · ZXing / CameraX · Navigation Component</div>
+                <div class="project-links">
+                    <a href="https://github.com/mohammedmekhdam/secure-scan" target="_blank" rel="noopener noreferrer">Source code on GitHub</a>
+                </div>
+            </article>
+
+            <article class="project">
+                <div class="project-head">
                     <h3>Private Real-Time Messaging App (WhatsApp-style)</h3>
                     <span class="project-meta mono">Private app · 3 years</span>
                 </div>
@@ -142,15 +159,15 @@
                 </div>
                 <div class="skill-row">
                     <strong>Architecture &amp; data</strong>
-                    <span>MVVM, Repository pattern, Room (foreign keys, relations, transactions), LiveData, ViewModel, FileProvider, PdfDocument</span>
+                    <span>Clean Architecture, MVVM, Repository pattern, Hilt (DI), Room (foreign keys, relations, transactions), SQLCipher, LiveData, ViewModel, Navigation Component, Data Binding, FileProvider, PdfDocument</span>
                 </div>
                 <div class="skill-row">
                     <strong>Chat &amp; backend</strong>
-                    <span>XMPP, Openfire, Smack, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging, Retrofit 2, OkHttp, Gson, REST APIs</span>
+                    <span>XMPP, Openfire, Smack, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging, Retrofit 2, OkHttp, Gson, RxJava2, REST APIs</span>
                 </div>
                 <div class="skill-row">
                     <strong>Day-to-day tools</strong>
-                    <span>Android Studio, Gradle, Git and GitHub, ADB, Logcat, JUnit 4, crash and ANR debugging, Play Store Target SDK updates</span>
+                    <span>Android Studio, Gradle, Git and GitHub, ADB, Logcat, ZXing / CameraX (QR scanning), JUnit 4, crash and ANR debugging, Play Store Target SDK updates</span>
                 </div>
             </div>
         </section>

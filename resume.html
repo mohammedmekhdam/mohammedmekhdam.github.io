@@ -99,7 +99,7 @@
         }
 
         section {
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
         h2 {
@@ -136,7 +136,7 @@
         }
 
         .item {
-            margin-bottom: 12px;
+            margin-bottom: 9px;
         }
 
         .item-header {
@@ -176,8 +176,8 @@
         }
 
         li {
-            margin-bottom: 4px;
-            font-size: 9.2pt;
+            margin-bottom: 3px;
+            font-size: 9.1pt;
         }
 
         @media print {
@@ -234,15 +234,15 @@
                 </tr>
                 <tr>
                     <td class="label">Architecture &amp; data:</td>
-                    <td>MVVM, Repository pattern, Room (foreign keys, relations, transactions), LiveData, ViewModel, FileProvider, native PdfDocument</td>
+                    <td>Clean Architecture, MVVM, Repository pattern, Hilt (DI), Room (foreign keys, relations, transactions), SQLCipher, LiveData, ViewModel, Navigation Component, Data Binding, FileProvider, native PdfDocument</td>
                 </tr>
                 <tr>
                     <td class="label">Chat &amp; backend:</td>
-                    <td>XMPP, Openfire, Smack, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging (FCM), Retrofit 2, OkHttp, Gson, REST APIs</td>
+                    <td>XMPP, Openfire, Smack, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging (FCM), Retrofit 2, OkHttp, Gson, RxJava2, REST APIs</td>
                 </tr>
                 <tr>
                     <td class="label">Tools &amp; quality:</td>
-                    <td>Android Studio, Gradle, Git and GitHub, ADB, Logcat, JUnit 4, crash and ANR debugging, Play Store Target SDK 34/35 updates</td>
+                    <td>Android Studio, Gradle, Git and GitHub, ADB, Logcat, ZXing / CameraX (QR scanning), JUnit 4, crash and ANR debugging, Play Store Target SDK 34/35 updates</td>
                 </tr>
             </table>
         </section>
@@ -267,7 +267,7 @@
         </section>
 
         <section>
-            <h2>Public Project</h2>
+            <h2>Public Projects</h2>
 
             <div class="item">
                 <div class="item-header">
@@ -284,6 +284,22 @@
                     <li>Wrote custom Canvas views for a category donut chart and a monthly revenue vs. expenses bar chart.</li>
                     <li>Added native A4 PDF invoice export using PdfDocument and CSV expense export via FileProvider.</li>
                     <li>Covered invoice calculations, currency conversion, and CSV escaping with 12 passing JUnit tests and checked all screens on a physical Android tablet.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div class="item-title">Secure Scan: QR Visitor Verification &amp; Tracking App</div>
+                    <div class="item-date">Open Source (Solo)</div>
+                </div>
+                <div class="item-sub">
+                    Java, Kotlin, Clean Architecture, Hilt, Room + SQLCipher, Retrofit, ZXing ·
+                    <a href="https://github.com/mohammedmekhdam/secure-scan">github.com/mohammedmekhdam/secure-scan</a>
+                </div>
+                <ul>
+                    <li>Built solo from scratch to scan visitor QR codes (ZXing and CameraX), verify identity with backend APIs, and record entry/exit activity by location.</li>
+                    <li>Structured with Clean Architecture (data, domain, presentation) using Dagger Hilt for dependency injection, Data Binding, and Navigation Component.</li>
+                    <li>Encrypted local Room storage with SQLCipher and handled operator login plus loading, success, and error UI states.</li>
                 </ul>
             </div>
         </section>
