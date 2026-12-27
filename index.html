@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Mekhdam — Android Developer | Java, Kotlin, XML &amp; Real-Time Chat</title>
+    <meta name="description" content="Freelance Android Developer with 3+ years of experience building native Java/Kotlin apps, real-time XMPP/Openfire messaging, Firebase integrations, and offline-first MVVM/Room solutions.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="#">
+                <span class="brand-mark">MM</span>
+                <span>Mohammed Mekhdam</span>
+            </a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="btn btn-primary btn-sm" href="resume.html">Resume (PDF)</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="availability-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Available for Freelance &amp; Remote Contracts &bull; Egypt (UTC+2)
+                </div>
+
+                <h1>Android Developer Building Reliable, Real-Time &amp; Offline-First Apps</h1>
+                <p class="hero-sub">
+                    3+ years crafting production native Android apps with <strong>Java, Kotlin, XML, MVVM, Room, Retrofit, Firebase</strong>, and <strong>XMPP / Openfire real-time messaging</strong>. I help startups and businesses ship clean apps, add real-time chat, and fix or upgrade existing codebases.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View Projects</a>
+                    <a class="btn btn-outline" href="https://github.com/mohammedmekhdam" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+                    <a class="btn btn-teal" href="resume.html">Open 1-Page Resume</a>
+                </div>
+
+                <div class="trust-grid">
+                    <div class="trust-card">
+                        <strong>3+ Years Experience</strong>
+                        <span>Production Java &amp; Native Android</span>
+                    </div>
+                    <div class="trust-card">
+                        <strong>Real-Time Messaging</strong>
+                        <span>XMPP / Openfire / Smack &amp; Firebase</span>
+                    </div>
+                    <div class="trust-card">
+                        <strong>Offline-First Architecture</strong>
+                        <span>MVVM, Room, Retrofit &amp; Sync</span>
+                    </div>
+                    <div class="trust-card">
+                        <strong>Egypt (UTC+2)</strong>
+                        <span>Strong EU, UK, Gulf &amp; US-AM overlap</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">Services</div>
+                    <h2>How I Can Help Your Android Project</h2>
+                    <p>Focused, reliable engineering with clear daily updates and testable APK builds at every milestone.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="card service-card">
+                        <div class="service-icon">01</div>
+                        <h3>Native Android App Development</h3>
+                        <p>Clean, responsive native apps in Java and Kotlin using Material 3 XML layouts, ViewBinding, and maintainable MVVM architecture built to scale.</p>
+                    </article>
+                    <article class="card service-card">
+                        <div class="service-icon">02</div>
+                        <h3>Real-Time Chat &amp; Messaging</h3>
+                        <p>WhatsApp-style messaging integration powered by XMPP (Openfire &amp; Smack) or Firebase &mdash; including presence, delivery/read states, offline queueing, and push notifications.</p>
+                    </article>
+                    <article class="card service-card">
+                        <div class="service-icon">03</div>
+                        <h3>Bug Fixes, Crashes &amp; Play Store Upgrades</h3>
+                        <p>Fast debugging for crashes, ANRs, Gradle build failures, legacy Java/XML maintenance, and Google Play Target SDK (API 34/35) migrations.</p>
+                    </article>
+                    <article class="card service-card">
+                        <div class="service-icon">04</div>
+                        <h3>Offline-First Storage &amp; REST APIs</h3>
+                        <p>Relational Room databases, Retrofit/OkHttp API integrations with graceful offline fallback, custom Canvas charts, and native PDF/CSV exports.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">Featured Work</div>
+                    <h2>Selected Android Projects</h2>
+                    <p>A public open-source showcase alongside my 3-year production real-time messaging experience.</p>
+                </div>
+
+                <!-- Project 1: BizLedger -->
+                <article class="card project-card">
+                    <div class="project-top">
+                        <div>
+                            <span class="project-badge badge-public">Open-Source Portfolio App</span>
+                            <h3>BizLedger &mdash; Business Expense &amp; Invoice Tracker</h3>
+                        </div>
+                        <a class="btn btn-outline btn-sm" href="https://github.com/mohammedmekhdam/BizLedger" target="_blank" rel="noopener noreferrer">View Source on GitHub &rarr;</a>
+                    </div>
+
+                    <p class="project-desc">
+                        An offline-first Android business finance app for freelancers and small teams. Tracks multi-currency expenses with live ECB exchange rates (cached offline fallback), visualizes revenue vs. expenses via custom animated Canvas charts, manages itemized client invoices, and exports print-ready A4 PDF invoices and CSV reports using <code>FileProvider</code>. Includes 12 passing JUnit unit tests.
+                    </p>
+
+                    <div class="tag-row">
+                        <span class="tag">Java 17</span>
+                        <span class="tag">XML / Material 3</span>
+                        <span class="tag">MVVM &amp; LiveData</span>
+                        <span class="tag">Room 2.6</span>
+                        <span class="tag">Retrofit 2.11</span>
+                        <span class="tag">Custom Canvas Charts</span>
+                        <span class="tag">PdfDocument &amp; CSV</span>
+                        <span class="tag">JUnit 4</span>
+                    </div>
+
+                    <div class="project-media-layout">
+                        <div>
+                            <div class="media-label">Real Device Screenshots (Click to Zoom)</div>
+                            <div class="gallery-grid">
+                                <button class="shot-btn" type="button" data-src="assets/bizledger/01_dashboard.png" data-caption="BizLedger — Financial Dashboard &amp; Custom Charts">
+                                    <img src="assets/bizledger/01_dashboard.png" alt="BizLedger Dashboard screenshot" loading="lazy">
+                                    <span>Dashboard</span>
+                                </button>
+                                <button class="shot-btn" type="button" data-src="assets/bizledger/02_expenses.png" data-caption="BizLedger — Multi-Currency Expenses &amp; CSV Export">
+                                    <img src="assets/bizledger/02_expenses.png" alt="BizLedger Expenses screenshot" loading="lazy">
+                                    <span>Expenses</span>
+                                </button>
+                                <button class="shot-btn" type="button" data-src="assets/bizledger/03_add_expense.png" data-caption="BizLedger — Edit Expense with Live FX Conversion Preview">
+                                    <img src="assets/bizledger/03_add_expense.png" alt="BizLedger Edit Expense screenshot" loading="lazy">
+                                    <span>Edit &amp; Live FX</span>
+                                </button>
+                                <button class="shot-btn" type="button" data-src="assets/bizledger/04_invoices.png" data-caption="BizLedger — Invoices List &amp; Status Filters">
+                                    <img src="assets/bizledger/04_invoices.png" alt="BizLedger Invoices screenshot" loading="lazy">
+                                    <span>Invoices</span>
+                                </button>
+                                <button class="shot-btn" type="button" data-src="assets/bizledger/05_invoice_detail.png" data-caption="BizLedger — Invoice Preview &amp; Native PDF Export">
+                                    <img src="assets/bizledger/05_invoice_detail.png" alt="BizLedger Invoice Detail screenshot" loading="lazy">
+                                    <span>PDF Invoice</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="media-label">16s Walkthrough Demo</div>
+                            <div class="demo-box">
+                                <video controls preload="metadata" poster="assets/bizledger/01_dashboard.png">
+                                    <source src="assets/bizledger/bizledger_demo.mp4" type="video/mp4">
+                                    Your browser does not support video playback.
+                                </video>
+                                <div class="demo-caption">Recorded on physical Android hardware (SM_X946B)</div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Confidential Messaging App -->
+                <article class="card project-card">
+                    <div class="project-top">
+                        <div>
+                            <span class="project-badge badge-confidential">Confidential Production Case Study &bull; 3 Years Core Contributor</span>
+                            <h3>Enterprise Real-Time Messaging App (WhatsApp-Style)</h3>
+                        </div>
+                    </div>
+
+                    <p class="project-desc">
+                        Core Android developer on a private, production real-time messaging platform built on an <strong>XMPP (Openfire)</strong> backend using the <strong>Smack</strong> Android library. Due to NDA and confidentiality, source code and screenshots cannot be shared publicly, but the architecture and engineering responsibilities highlight my experience maintaining complex, always-connected Android applications.
+                    </p>
+
+                    <div class="highlights-grid">
+                        <div class="highlight-item">
+                            <strong>Real-Time XMPP &amp; Smack Transport</strong>
+                            <span>Persistent socket connections, session management, reconnection handling, presence states, and message delivery/read receipts against Openfire.</span>
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Offline-First Message Persistence</strong>
+                            <span>Local caching and queued message delivery using Room so chats remain responsive and reliable during unstable mobile network conditions.</span>
+                        </div>
+                        <div class="highlight-item">
+                            <strong>API, Firebase &amp; Notifications</strong>
+                            <span>REST API synchronization with Retrofit, push notification wake-ups with Firebase Cloud Messaging (FCM), and background reliability.</span>
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Maintainable Java / XML / MVVM Codebase</strong>
+                            <span>Feature delivery, bug triage, memory/performance improvements, and clean UI updates across complex conversation lists and chat screens.</span>
+                        </div>
+                    </div>
+
+                    <div class="tag-row">
+                        <span class="tag">Java</span>
+                        <span class="tag">Android XML</span>
+                        <span class="tag">XMPP</span>
+                        <span class="tag">Openfire</span>
+                        <span class="tag">Smack</span>
+                        <span class="tag">MVVM</span>
+                        <span class="tag">Room</span>
+                        <span class="tag">Retrofit</span>
+                        <span class="tag">Firebase (FCM)</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <div class="eyebrow">Technical Stack</div>
+                    <h2>Core Tools &amp; Technologies</h2>
+                    <p>Production-tested skills for both greenfield MVPs and maintaining existing Java/XML Android applications.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="card skill-group">
+                        <h3>Languages &amp; UI</h3>
+                        <div class="tag-row">
+                            <span class="tag">Java (3+ yrs)</span>
+                            <span class="tag">Kotlin (Working)</span>
+                            <span class="tag">Android XML</span>
+                            <span class="tag">Material Design 3</span>
+                            <span class="tag">ViewBinding</span>
+                            <span class="tag">Custom Canvas Views</span>
+                            <span class="tag">ConstraintLayout</span>
+                            <span class="tag">RecyclerView &amp; DiffUtil</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-group">
+                        <h3>Architecture &amp; Android Jetpack</h3>
+                        <div class="tag-row">
+                            <span class="tag">MVVM</span>
+                            <span class="tag">Repository Pattern</span>
+                            <span class="tag">Room Database</span>
+                            <span class="tag">LiveData &amp; MediatorLiveData</span>
+                            <span class="tag">ViewModel</span>
+                            <span class="tag">FileProvider</span>
+                            <span class="tag">Native PdfDocument</span>
+                            <span class="tag">Target SDK 34/35</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-group">
+                        <h3>Real-Time, Networking &amp; Backend</h3>
+                        <div class="tag-row">
+                            <span class="tag">XMPP</span>
+                            <span class="tag">Openfire</span>
+                            <span class="tag">Smack</span>
+                            <span class="tag">Firebase Auth</span>
+                            <span class="tag">Cloud Firestore</span>
+                            <span class="tag">Firebase Cloud Messaging</span>
+                            <span class="tag">Retrofit 2 &amp; OkHttp</span>
+                            <span class="tag">Gson / REST APIs</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-group">
+                        <h3>Tools, Debugging &amp; Delivery</h3>
+                        <div class="tag-row">
+                            <span class="tag">Android Studio</span>
+                            <span class="tag">Gradle</span>
+                            <span class="tag">Git &amp; GitHub</span>
+                            <span class="tag">ADB &amp; Logcat</span>
+                            <span class="tag">JUnit 4</span>
+                            <span class="tag">Crash &amp; ANR Debugging</span>
+                            <span class="tag">CSV / PDF Export</span>
+                            <span class="tag">Play Store Readiness</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div>
+                        <h2>Need a Reliable Android Developer?</h2>
+                        <p>Send me your app requirements, crash log, or feature idea. I reply quickly and share clear timelines, scope, and regular test APKs.</p>
+                    </div>
+                    <div class="contact-actions">
+                        <!-- Replace YOUR_PROFILE with your live Upwork profile URL after publishing -->
+                        <a class="btn btn-white" href="https://www.upwork.com/freelancers/YOUR_PROFILE" target="_blank" rel="noopener noreferrer">Hire on Upwork</a>
+                        <!-- Replace mohammedmekhdam@example.com with your real business email -->
+                        <a class="btn btn-glass" href="mailto:mohammedmekhdam@example.com">Email Me</a>
+                        <a class="btn btn-glass" href="https://github.com/mohammedmekhdam" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            &copy; 2026 Mohammed Mekhdam &bull; Android Developer (Egypt, UTC+2) &bull;
+            <a href="https://github.com/mohammedmekhdam" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
+            <a href="resume.html">Resume</a>
+        </div>
+    </footer>
+
+    <!-- Screenshot Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+        <div class="lightbox-inner">
+            <img id="lightboxImg" src="assets/bizledger/01_dashboard.png" alt="Expanded app screenshot">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            var lightbox = document.getElementById("lightbox");
+            var lightboxImg = document.getElementById("lightboxImg");
+            var lightboxCaption = document.getElementById("lightboxCaption");
+            var closeBtn = document.getElementById("lightboxClose");
+
+            function openLightbox(src, caption) {
+                lightboxImg.src = src;
+                lightboxCaption.textContent = caption || "";
+                lightbox.classList.add("open");
+            }
+
+            function closeLightbox() {
+                lightbox.classList.remove("open");
+            }
+
+            var buttons = document.querySelectorAll(".shot-btn");
+            for (var i = 0; i < buttons.length; i++) {
+                buttons[i].addEventListener("click", function () {
+                    openLightbox(this.getAttribute("data-src"), this.getAttribute("data-caption"));
+                });
+            }
+
+            closeBtn.addEventListener("click", closeLightbox);
+            lightbox.addEventListener("click", function (e) {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape" && lightbox.classList.contains("open")) {
+                    closeLightbox();
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
