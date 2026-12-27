@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammed Mekhdam — Android Developer Resume</title>
+    <title>Mohammed Mekhdam, Android Developer Resume</title>
     <style>
         @page {
             size: A4;
-            margin: 12mm;
+            margin: 13mm;
         }
 
         * {
@@ -17,10 +17,10 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background: #E2E8F0;
-            color: #0F172A;
-            line-height: 1.45;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #E5E7EB;
+            color: #111827;
+            line-height: 1.48;
             font-size: 9.8pt;
         }
 
@@ -38,24 +38,20 @@
         .toolbar button {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
-            padding: 8px 16px;
-            border-radius: 8px;
+            padding: 8px 14px;
+            border-radius: 6px;
             font-size: 13px;
             font-weight: 600;
             cursor: pointer;
             text-decoration: none;
-            border: 1px solid transparent;
-        }
-
-        .btn-back {
+            border: 1px solid #D1D5DB;
             background: #FFFFFF;
-            color: #0F172A;
-            border-color: #CBD5E1;
+            color: #111827;
         }
 
-        .btn-print {
+        .toolbar button {
             background: #1E3A5F;
+            border-color: #1E3A5F;
             color: #FFFFFF;
         }
 
@@ -65,36 +61,36 @@
             margin: 12px auto 24px;
             background: #FFFFFF;
             padding: 15mm 16mm;
-            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+            box-shadow: 0 8px 24px rgba(17, 24, 39, 0.12);
         }
 
         header {
-            border-bottom: 2px solid #1E3A5F;
-            padding-bottom: 11px;
-            margin-bottom: 14px;
+            border-bottom: 1.5px solid #1E3A5F;
+            padding-bottom: 10px;
+            margin-bottom: 16px;
         }
 
         h1 {
-            font-size: 21pt;
-            color: #0F172A;
+            font-size: 20pt;
+            color: #111827;
             letter-spacing: -0.02em;
             line-height: 1.15;
         }
 
         .role {
-            font-size: 11pt;
-            font-weight: 600;
-            color: #0F766E;
+            font-size: 10.5pt;
+            font-weight: 500;
+            color: #374151;
             margin-top: 2px;
         }
 
         .meta {
             margin-top: 6px;
             font-size: 8.8pt;
-            color: #475569;
+            color: #4B5563;
             display: flex;
             flex-wrap: wrap;
-            gap: 6px 14px;
+            gap: 4px 12px;
         }
 
         .meta a {
@@ -103,21 +99,22 @@
         }
 
         section {
-            margin-bottom: 14px;
+            margin-bottom: 15px;
         }
 
         h2 {
-            font-size: 9.8pt;
+            font-size: 9.2pt;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.06em;
             color: #1E3A5F;
-            border-bottom: 1px solid #CBD5E1;
+            border-bottom: 1px solid #E5E7EB;
             padding-bottom: 3px;
             margin-bottom: 8px;
         }
 
         p {
-            color: #334155;
+            color: #374151;
+            font-size: 9.4pt;
         }
 
         .skills-table {
@@ -129,17 +126,17 @@
             padding: 3px 0;
             vertical-align: top;
             font-size: 9.2pt;
-            color: #334155;
+            color: #374151;
         }
 
         .skills-table td.label {
-            width: 160px;
-            font-weight: 700;
-            color: #0F172A;
+            width: 145px;
+            font-weight: 600;
+            color: #111827;
         }
 
         .item {
-            margin-bottom: 11px;
+            margin-bottom: 12px;
         }
 
         .item-header {
@@ -150,24 +147,22 @@
         }
 
         .item-title {
-            font-size: 10.3pt;
+            font-size: 10.2pt;
             font-weight: 700;
-            color: #0F172A;
+            color: #111827;
         }
 
         .item-date {
             font-size: 8.8pt;
-            font-weight: 600;
-            color: #64748B;
+            color: #6B7280;
             white-space: nowrap;
         }
 
         .item-sub {
-            font-size: 9pt;
-            color: #0F766E;
-            font-weight: 600;
+            font-size: 8.9pt;
+            color: #4B5563;
             margin-top: 1px;
-            margin-bottom: 4px;
+            margin-bottom: 5px;
         }
 
         .item-sub a {
@@ -176,30 +171,13 @@
         }
 
         ul {
-            padding-left: 16px;
-            color: #334155;
+            padding-left: 17px;
+            color: #374151;
         }
 
         li {
-            margin-bottom: 3.5px;
+            margin-bottom: 4px;
             font-size: 9.2pt;
-        }
-
-        .services-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-            margin-top: 4px;
-        }
-
-        .service-pill {
-            font-size: 8.6pt;
-            font-weight: 600;
-            color: #1E3A5F;
-            background: #F1F5F9;
-            border: 1px solid #CBD5E1;
-            border-radius: 999px;
-            padding: 3px 10px;
         }
 
         @media print {
@@ -224,17 +202,17 @@
 <body>
 
     <div class="toolbar">
-        <a class="btn-back" href="index.html">&larr; Back to Portfolio</a>
-        <button class="btn-print" type="button" onclick="window.print()">Print / Save as PDF</button>
+        <a href="index.html">Back to portfolio</a>
+        <button type="button" onclick="window.print()">Print / Save as PDF</button>
     </div>
 
     <main class="page">
         <header>
             <h1>Mohammed Mekhdam</h1>
-            <div class="role">Android App Developer &bull; Java, Kotlin, XML &amp; Real-Time Messaging</div>
+            <div class="role">Android App Developer (Java, Kotlin, XML, XMPP / Firebase)</div>
             <div class="meta">
                 <span>Egypt (UTC+2)</span>
-                <!-- Replace with your real business email before saving PDF -->
+                <!-- Replace with your real email before saving PDF -->
                 <a href="mailto:mohammedmekhdam@example.com">mohammedmekhdam@example.com</a>
                 <a href="https://github.com/mohammedmekhdam">github.com/mohammedmekhdam</a>
                 <a href="https://mohammedmekhdam.github.io">mohammedmekhdam.github.io</a>
@@ -242,90 +220,79 @@
         </header>
 
         <section>
-            <h2>Professional Summary</h2>
+            <h2>Summary</h2>
             <p>
-                Native Android Developer with <strong>3+ years of production experience</strong> building and maintaining reliable mobile applications in <strong>Java and XML</strong>, with working proficiency in Kotlin. Core expertise in <strong>real-time messaging platforms (XMPP, Openfire, Smack)</strong>, offline-first data architecture (<strong>MVVM, Room, Retrofit</strong>), and <strong>Firebase integrations</strong>. Experienced delivering clean UI updates, resilient background syncing, crash/ANR fixes, and Play Store-ready builds with clear written communication.
+                Android developer with 3 years of experience building and maintaining native apps in Java and XML, with working knowledge of Kotlin. Most of my background is in real-time messaging on XMPP (Openfire and Smack), offline storage with Room, REST API integration with Retrofit, and Firebase Cloud Messaging. I also handle bug fixes, crash debugging, and Google Play Target SDK upgrades for existing apps.
             </p>
         </section>
 
         <section>
-            <h2>Core Technical Skills</h2>
+            <h2>Skills</h2>
             <table class="skills-table">
                 <tr>
                     <td class="label">Languages &amp; UI:</td>
-                    <td>Java (3+ years), Kotlin (working knowledge), Android XML, Material Design 3, ViewBinding, ConstraintLayout, RecyclerView / DiffUtil, Custom Canvas Views</td>
+                    <td>Java (3 years), Kotlin (working knowledge), Android XML, Material 3, ViewBinding, ConstraintLayout, RecyclerView, Custom Canvas Views</td>
                 </tr>
                 <tr>
-                    <td class="label">Architecture &amp; Storage:</td>
-                    <td>MVVM, Repository Pattern, Room Database (Foreign Keys, Transactions, Relations), LiveData / MediatorLiveData, ViewModel, FileProvider, Native PdfDocument</td>
+                    <td class="label">Architecture &amp; data:</td>
+                    <td>MVVM, Repository pattern, Room (foreign keys, relations, transactions), LiveData, ViewModel, FileProvider, native PdfDocument</td>
                 </tr>
                 <tr>
-                    <td class="label">Real-Time &amp; Networking:</td>
-                    <td>XMPP, Openfire Backend, Smack Client Library, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging (FCM), Retrofit 2, OkHttp, Gson, REST APIs</td>
+                    <td class="label">Chat &amp; backend:</td>
+                    <td>XMPP, Openfire, Smack, Firebase Auth, Cloud Firestore, Firebase Cloud Messaging (FCM), Retrofit 2, OkHttp, Gson, REST APIs</td>
                 </tr>
                 <tr>
-                    <td class="label">Tools &amp; Quality:</td>
-                    <td>Android Studio, Gradle, Git / GitHub, ADB &amp; Logcat, JUnit 4, Crash/ANR Debugging, Target SDK 34/35 Migration, CSV &amp; PDF Generation</td>
+                    <td class="label">Tools &amp; quality:</td>
+                    <td>Android Studio, Gradle, Git and GitHub, ADB, Logcat, JUnit 4, crash and ANR debugging, Play Store Target SDK 34/35 updates</td>
                 </tr>
             </table>
         </section>
 
         <section>
-            <h2>Professional Experience</h2>
+            <h2>Experience</h2>
 
             <div class="item">
                 <div class="item-header">
-                    <div class="item-title">Android App Developer &mdash; Real-Time Messaging Platform (Confidential / Private App)</div>
-                    <div class="item-date">3 Years</div>
+                    <div class="item-title">Android Developer, Private Messaging App (Confidential)</div>
+                    <div class="item-date">3 years</div>
                 </div>
-                <div class="item-sub">Java &bull; XML &bull; XMPP (Openfire / Smack) &bull; MVVM &bull; Room &bull; Retrofit &bull; Firebase</div>
+                <div class="item-sub">Java, XML, XMPP (Openfire / Smack), MVVM, Room, Retrofit, Firebase</div>
                 <ul>
-                    <li>Developed and maintained a production WhatsApp-style Android chat application built on an <strong>XMPP Openfire</strong> backend using the <strong>Smack</strong> Android library.</li>
-                    <li>Implemented and stabilized real-time messaging workflows including persistent connections, automatic reconnection handling, user presence, and delivery/read status updates.</li>
-                    <li>Engineered offline-first local message persistence and resilient synchronization using <strong>Room</strong> and <strong>Retrofit</strong>, keeping chats fast on unstable mobile networks.</li>
-                    <li>Integrated <strong>Firebase Cloud Messaging (FCM)</strong> for push notifications and background message wake-ups while resolving crashes, ANRs, and legacy UI bugs.</li>
-                    <li>Collaborated on clean <strong>MVVM</strong> architecture and responsive <strong>Material XML</strong> chat screens supporting high daily message volume.</li>
+                    <li>Worked on a private WhatsApp-style Android chat app backed by an XMPP Openfire server using the Smack library.</li>
+                    <li>Maintained persistent XMPP/Smack connections, auto-reconnect logic across network changes, online presence, and sent/delivered/read states.</li>
+                    <li>Cached chats locally in Room and synced with backend REST APIs via Retrofit so messages still load and queue when the network drops.</li>
+                    <li>Integrated Firebase Cloud Messaging (FCM) to deliver push wake-ups reliably in the background.</li>
+                    <li>Built new XML screens following MVVM, resolved crashes and ANRs, and kept the existing Java codebase clean and easy to maintain.</li>
                 </ul>
             </div>
         </section>
 
         <section>
-            <h2>Featured Public Project</h2>
+            <h2>Public Project</h2>
 
             <div class="item">
                 <div class="item-header">
-                    <div class="item-title">BizLedger &mdash; Business Expense &amp; Invoice Tracker (Android)</div>
+                    <div class="item-title">BizLedger: Business Expense &amp; Invoice Tracker</div>
                     <div class="item-date">Open Source</div>
                 </div>
                 <div class="item-sub">
-                    Java 17 &bull; XML / Material 3 &bull; MVVM &bull; Room 2.6 &bull; Retrofit 2.11 &bull; JUnit 4 &mdash;
+                    Java 17, XML, Material 3, MVVM, Room 2.6, Retrofit 2.11, JUnit 4 ·
                     <a href="https://github.com/mohammedmekhdam/BizLedger">github.com/mohammedmekhdam/BizLedger</a>
                 </div>
                 <ul>
-                    <li>Built an offline-first business finance app with multi-currency expense tracking, live ECB FX rate sync (Frankfurter API) with cached offline fallback, and automated USD normalization.</li>
-                    <li>Designed custom animated Canvas charts (category Donut Chart &amp; Revenue vs. Expenses Bar Chart) and a real-time KPI dashboard (Net Profit, Paid Revenue, Expenses, Pending Invoices).</li>
-                    <li>Implemented itemized client invoices with dynamic line items, tax calculations, status workflow (<code>DRAFT</code> / <code>SENT</code> / <code>PAID</code>), native A4 <strong>PDF export</strong> (<code>PdfDocument</code>), and <strong>CSV export</strong> via <code>FileProvider</code>.</li>
-                    <li>Verified core calculation, currency conversion, and CSV-escaping logic with <strong>12/12 passing JUnit unit tests</strong> and visually QA-tested on physical Android hardware.</li>
+                    <li>Built an offline-first Android app for freelancers to track multi-currency expenses and itemized client invoices.</li>
+                    <li>Connected to the Frankfurter exchange rate API via Retrofit with cached fallback rates stored in Room for offline use.</li>
+                    <li>Wrote custom Canvas views for a category donut chart and a monthly revenue vs. expenses bar chart.</li>
+                    <li>Added native A4 PDF invoice export using PdfDocument and CSV expense export via FileProvider.</li>
+                    <li>Covered invoice calculations, currency conversion, and CSV escaping with 12 passing JUnit tests and checked all screens on a physical Android tablet.</li>
                 </ul>
             </div>
         </section>
 
         <section>
-            <h2>Freelance Services Offered</h2>
-            <div class="services-list">
-                <span class="service-pill">Bug Fixes &amp; Crash Resolution</span>
-                <span class="service-pill">Google Play Target SDK 34/35 Upgrades</span>
-                <span class="service-pill">Real-Time Chat (XMPP / Openfire / Firebase)</span>
-                <span class="service-pill">Legacy Java &amp; XML App Maintenance</span>
-                <span class="service-pill">REST API &amp; Room Offline Sync</span>
-                <span class="service-pill">PDF / CSV Reporting &amp; New Features</span>
-            </div>
-        </section>
-
-        <section>
-            <h2>Availability &amp; Working Style</h2>
+            <h2>Freelance Work</h2>
             <p>
-                Based in <strong>Egypt (UTC+2)</strong> with strong overlap across European, UK, Gulf, and US morning hours. Available for fixed-price milestones and hourly contracts with daily written updates and testable APK builds.
+                Available for bug fixing, crash and Gradle build resolution, Google Play Target SDK 34/35 upgrades, REST API and Firebase features, and XMPP/Openfire or Firebase chat integrations. Based in Egypt (UTC+2) with good overlap across Europe, the UK, the Gulf, and US mornings. I share clear written updates and test APKs as work progresses.
             </p>
         </section>
     </main>
